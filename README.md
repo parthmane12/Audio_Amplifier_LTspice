@@ -61,7 +61,7 @@ Audio Input
 
 The important internal nodes used during transient analysis were `V_preamp`, `V_gain`, `V_filter`, and `V_out`.
 
-![Complete LTspice circuit](images/circuit.png)
+![Complete LTspice circuit](Images/Audio_Amplifier_Class_AB.png)
 
 ### Nominal simulation conditions
 
@@ -113,7 +113,7 @@ A_v(dB)=20\log_{10}(A_v)
 
 The average gain over the first three small-signal readings is approximately **449.1 V/V**, or **53.05 dB**.
 
-![Experiment 1: Input amplitude vs output amplitude](images/exp1_input_amplitude.png)
+
 
 The LTspice waveform at higher input amplitude shows the output becoming limited at approximately **4.59 V peak**. This indicates that the amplifier has entered a nonlinear/clipping region.
 
@@ -132,7 +132,8 @@ The input amplitude was kept at **10 mV peak** while the input frequency was var
 The voltage gain in decibels is:
 
 \[
-A_v(dB)=20\log_{10}\left|rac{V_{out}}{V_{in}}ight|
+A_v(dB)=20\log_{10}\left|rac{V_{out}}{V_{in}}
+ight|
 \]
 
 ### Observation table
