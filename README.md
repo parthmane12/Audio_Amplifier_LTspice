@@ -105,6 +105,8 @@ Efficiency uses the total power from all four supplies.
 | 16 Ω | 7.99 V | 2.887 V | 0.180 A | 0.52 W | 0.97 W | 53% |
 | 32 Ω | 8.04 V | 2.909 V | 0.091 A | 0.26 W | 0.62 W | 42% |
 
+At 4 Ω the waveform shows visible distortion (flattened positive peak and a step at zero crossing), so 1.64 W is not an undistorted power rating.
+
 ![Output for different loads](Images/exp2_load.png)
 
 ## 3. Class-AB vs Class-B (10 mV, 1 kHz, 10 Ω)
